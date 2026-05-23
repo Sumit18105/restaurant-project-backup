@@ -1,0 +1,42 @@
+# Node
+node_modules/
+
+# Env
+.env
+.env.*
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+
+# Mongo
+*.sqlite
+*.db
+
+# Frontend
+aurum-frontend/node_modules/
+aurum-frontend/dist/
+aurum-frontend/build/
+
+# Backend
+restaurant-backend/node_modules/
+restaurant-backend/dist/
+restaurant-backend/build/
